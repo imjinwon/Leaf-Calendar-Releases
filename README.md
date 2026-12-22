@@ -31,7 +31,7 @@
 - **다음 일정을 보고 싶을 때** 설정에서 일정 목록을 오른쪽이나 아래에 배치한다. 위 화면은 오른쪽에 둔 예시다.
 - 돋보기로 일정 제목이나 장소를 검색할 수 있다. 글자 크기, 투명도, 흐림은 설정에서 바꾼다.
 
-### CalWall이나 Leaf Calendar를 이미 쓰고 있다면
+### 기존 사용자의 업데이트 방법
 
 달력을 오른쪽 클릭하고 **업데이트 확인 → 지금 업데이트**를 선택한다. 직접 업데이트하려면 [패치 파일](https://github.com/imjinwon/Leaf-Calendar-Releases/releases/latest/download/Leaf-Calendar-Patch.exe)을 실행한다. **기존 앱은 지우지 않는다.** 제거하면 이 PC에만 저장한 일정과 설정도 삭제된다.
 
@@ -62,7 +62,7 @@ Starting with 1.14.6, you can turn on **Settings → Share usage statistics**. I
 - **See what’s coming up.** Place the agenda on the right, as shown above, or below the calendar.
 - **Find an event.** Click the magnifying glass to search by title or location. You can adjust text size, opacity, and blur in Settings.
 
-### Updating from CalWall or Leaf Calendar
+### Updating an existing installation
 
 Right-click the calendar and choose **Check for updates → Update now**, or [download the patch](https://github.com/imjinwon/Leaf-Calendar-Releases/releases/latest/download/Leaf-Calendar-Patch.exe). **Keep the existing app installed.** Uninstalling it also deletes local settings and events stored only on this PC.
 
