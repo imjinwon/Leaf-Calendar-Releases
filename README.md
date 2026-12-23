@@ -22,7 +22,7 @@
 
 ### 사용 통계는 선택 사항이다
 
-1.14.6부터 **설정 → 사용 통계 보내기 (선택)**에서 켤 수 있다. 처음에는 꺼져 있다. 어떤 정보를 보내는지 궁금하면 옆의 **수집 항목**을 누른다. [개인정보 안내](PRIVACY.md#한국어)
+1.14.7에서는 설치할 때나 설정에서 사용 통계를 켤 수 있다. 기본값은 꺼짐이며 1.14.6에서 동의했어도 다시 선택해야 한다. 어떤 정보를 보내는지 궁금하면 옆의 **수집 항목**을 누른다. [개인정보 안내](PRIVACY.md#한국어)
 
 ### 자주 쓰는 기능
 
@@ -53,7 +53,7 @@ You can keep events and tasks on this PC or connect Google Calendar later in Set
 
 ### Optional usage statistics
 
-Starting with 1.14.6, you can turn on **Settings → Share usage statistics**. It’s off by default. See the [privacy notice](PRIVACY.md#english) for what the app sends and how to stop sharing.
+In 1.14.7, you can share usage statistics during setup or in Settings. Sharing is off by default, even if you opted in on 1.14.6. See the [privacy notice](PRIVACY.md#english) for what the app sends and how to stop sharing.
 
 ### Everyday shortcuts
 
@@ -76,6 +76,6 @@ To go back, open **Leaf Calendar - Rollback** from the Windows Start menu. This 
 
 **파일 확인 · File verification**
 
-[최신 릴리스](https://github.com/imjinwon/Leaf-Calendar-Releases/releases/latest)의 `SHA256SUMS.txt`에서 파일 해시를 확인할 수 있다. 1.14.6은 앱에서 패치 서명을 확인한다. EXE에는 Windows 게시자 서명이 없다. GitHub의 **Source code**에는 안내 자료만 들어 있다.
+[최신 릴리스](https://github.com/imjinwon/Leaf-Calendar-Releases/releases/latest)의 `SHA256SUMS.txt`에서 파일 해시를 확인할 수 있다. 1.14.7은 앱에서 패치 서명을 확인한다. EXE에는 Windows 게시자 서명이 없다. GitHub의 **Source code**에는 안내 자료만 들어 있다.
 
-You can check your download against `SHA256SUMS.txt` on the [latest release page](https://github.com/imjinwon/Leaf-Calendar-Releases/releases/latest). Leaf Calendar verifies the patch signature. The 1.14.6 executables have no Windows publisher signature. GitHub’s **Source code** archives contain the guides and images only.
+You can check your download against `SHA256SUMS.txt` on the [latest release page](https://github.com/imjinwon/Leaf-Calendar-Releases/releases/latest). Leaf Calendar verifies the patch signature. The 1.14.7 executables have no Windows publisher signature. GitHub’s **Source code** archives contain the guides and images only.
