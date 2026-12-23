@@ -4,7 +4,7 @@
 
 ## 한국어
 
-Windows용 1.14.6 기준 · [사용 안내로 돌아가기](README.md)
+Windows용 1.14.6 및 1.14.7 · [사용 안내로 돌아가기](README.md)
 
 설치본 설명서의 개인정보 처리방침 링크가 열리지 않을 때 이 안내를 참고한다. 아래 내용은 현재 앱의 데이터 처리와 사용자가 선택할 수 있는 설정을 설명한다.
 
@@ -25,13 +25,14 @@ Windows용 1.14.6 기준 · [사용 안내로 돌아가기](README.md)
 
 ### 사용 통계 (기본값 꺼짐)
 
-**설정 → 사용 통계 보내기 (선택)**에 체크하고 저장한 경우에만 개발자의 Google Apps Script를 거쳐 비공개 Google Sheets에 다음 항목을 보낸다.
+1.14.6에서는 설정에서만 동의할 수 있다. 1.14.7에서는 설치 중 사용 통계 전송을 선택하거나 **설정 → 사용 통계 보내기**를 체크하고 저장한 경우에만 개발자의 Google Apps Script를 거쳐 비공개 Google Sheets에 다음 항목을 보낸다.
 
+- 1.14.7 추가 항목 — 동의 후 첫 활동일 여부와 Google 로그인 성공 횟수(재연결 포함). 설치 중 동의한 경우에만 설치 완료와 첫 실행도 집계한다.
 - 한국 기준 날짜, 무작위 설치 번호, 앱 버전, 언어
 - Google 연결, 다크 테마, 다중 모니터, 일정 목록, 날씨 사용 여부
 - 날짜 보기, 검색, 일정 추가, 할 일 추가, 설정 창을 연 횟수. 창을 열었다가 취소한 경우도 포함한다.
 
-사용 통계에는 이메일, 일정과 할 일의 내용, 검색어, 위치를 포함하지 않는다. 설치 번호로 같은 날의 집계를 갱신하고 여러 날에 걸쳐 사용한 설치 수를 계산한다. 변경된 일별 합계를 약 30분 간격으로 보내며 최근 35일치를 보관한다.
+사용 통계에는 이메일, 일정과 할 일의 내용, 검색어, 위치를 포함하지 않는다. 설치 번호로 같은 날의 집계를 갱신하고 여러 날에 걸쳐 사용한 설치 수를 계산한다. 1.14.7에서는 설치 직후와 첫 실행 때 별도로 보고하며 신규 활성과 전날 대비 재방문율을 계산한다. 1.14.6의 동의는 새 버전으로 승계하지 않는다. 동의 전 기록은 소급하지 않는다. 변경된 일별 합계를 약 30분 간격으로 보내며 최근 35일치를 보관한다.
 
 체크를 해제하고 저장하면 이후 전송이 멈추고 PC에서 설치 번호와 미전송 기록을 지운다. 이전에 보낸 기록은 보관 기간이 지나면 삭제된다. 다시 켜면 새 번호를 발급한다.
 
@@ -41,7 +42,7 @@ Windows용 1.14.6 기준 · [사용 안내로 돌아가기](README.md)
 
 ## English
 
-Leaf Calendar 1.14.6 for Windows · [Back to the guide](README.md#english)
+Leaf Calendar 1.14.6 and 1.14.7 for Windows · [Back to the guide](README.md#english)
 
 Use this notice if the privacy link in the bundled guide does not open.
 
@@ -62,13 +63,14 @@ Use this notice if the privacy link in the bundled guide does not open.
 
 ### Usage statistics (off by default)
 
-If you turn on **Settings → Share usage statistics** and save, the app sends the following data to the developer’s private Google Sheet through Google Apps Script.
+Version 1.14.6 only supports opting in through Settings. In version 1.14.7, if you opt in at installation or turn on **Settings → Share usage statistics** and save, the app sends the following data to the developer’s private Google Sheet through Google Apps Script.
 
+- Added in 1.14.7 — installation and first launch if you opted in at setup, successful Google logins including reconnections after consent, and whether this is the first active day after consent
 - Date in Korea, random installation ID, app version and language
 - Whether you use a Google connection, dark theme, multiple monitors, the agenda or weather
 - How often you open day view, search, new event, new task and settings. Opening a window counts even if you cancel.
 
-These reports exclude email addresses, event and task contents, search terms and location. The ID lets us update daily totals and count active installations across days. The app sends changed totals roughly every 30 minutes. We keep the most recent 35 days.
+These reports exclude email addresses, event and task contents, search terms and location. The ID lets us update daily totals and count active installations across days. Version 1.14.7 reports setup and first launch separately. We calculate new activity and next-day retention. Consent from 1.14.6 is not carried over. Earlier activity is not reported retroactively. The app sends changed totals roughly every 30 minutes. We keep the most recent 35 days.
 
 Uncheck the option and save to stop sending reports and remove the local ID and unsent counts. Earlier reports expire on schedule. Turning sharing on again creates a new ID.
 
